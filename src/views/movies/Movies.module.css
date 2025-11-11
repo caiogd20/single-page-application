@@ -1,0 +1,27 @@
+.moviesList{
+	display: flex;
+	flex-wrap: wrap;
+	text-align: center;
+	justify-content: center;
+}
+.movies h1{
+	text-align: center;
+
+}
+.movies div{
+	text-align: center;
+	margin: 10px;
+}
+.favoritesBtn{
+	text-decoration: none;
+	color: black;
+	border: black solid 2px;
+	border-radius: 15px;
+	padding: 5px;
+	font-weight: bolder;
+	background-color: white;
+}
+.favoritesBtn:hover{
+	color: blue;
+}
+

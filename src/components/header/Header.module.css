@@ -1,0 +1,31 @@
+.header{
+	background-color: #333;
+	color: white;
+	padding: 10px 0;
+	text-align: center;
+}
+.header ul{
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+}
+.header ul li{
+	margin: 0 15px;
+	text-decoration: none;
+	color: black;
+	border: black solid 2px;
+	border-radius: 15px;
+	padding: 5px;
+	font-weight: bolder;
+	background-color: white;
+}
+.menuBtn{
+	text-decoration: none;
+	color: black;
+	font-weight: bolder;
+}
+.menuBtn:hover{
+	color: blue;
+}

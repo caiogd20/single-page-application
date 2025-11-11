@@ -1,0 +1,15 @@
+.movie{
+	background-color: white;
+	border-radius: 20px;
+	padding: 10px;
+	width: 800px;
+	text-align: center;
+	margin: 0 auto;
+	
+}
+.movie img{
+	display: block;
+	margin: 0 auto;
+	border-radius: 20px;
+}
+
